@@ -3,6 +3,6 @@
 **/*.env
 .vscode
 
-./docs/helpful-commands.txt
-./docs/coding-standards.txt
-./docs/template.md
+/docs/helpful-commands.txt
+/docs/coding-standards.txt
+/docs/template.md
