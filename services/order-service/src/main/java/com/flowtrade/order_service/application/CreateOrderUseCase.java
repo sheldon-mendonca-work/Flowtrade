@@ -109,7 +109,9 @@ public class CreateOrderUseCase {
       resultEnum = OrderCreateResultEnum.CREATED;
       
     } catch(InvalidIdempotencyKeyException exception){
-      throw exception;
+      span.recordException(exception);
+      span.setStatus(StatusCode.ERROR);
+        throw exception;
     } catch (RuntimeException exception) {
       
       metrics.orderFailed();

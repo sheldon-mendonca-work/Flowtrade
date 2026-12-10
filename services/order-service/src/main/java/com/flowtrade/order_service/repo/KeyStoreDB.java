@@ -1,8 +1,6 @@
 package com.flowtrade.order_service.repo;
 
-import com.flowtrade.order_service.domain.order.IdempotencyKey;
+import org.springframework.data.jpa.repository.JpaRepository;
 
-public interface KeyStoreDB<T> {
-  public void save(IdempotencyKey key, T payload);
-  public T get(IdempotencyKey key);
+public interface KeyStoreDB<T, U>  extends JpaRepository<T, U>{
 }
